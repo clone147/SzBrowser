@@ -1,0 +1,10 @@
+bin/
+obj/
+output/
+publish-full-portable/
+WebView2Runtime/
+*.log
+nul
+.vs/
+*.user
+Launcher/SzBrowser.zip
